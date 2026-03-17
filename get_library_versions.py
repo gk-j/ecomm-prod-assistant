@@ -1,9 +1,28 @@
 import importlib.metadata
 
 packages=[
+    "beautifulsoup4",
+    "fastapi",
+    "html5lib",
     "langchain",
+    "langchain-astradb",
+    "langchain_core",
+    "langchain-google-genai",
+    "langchain-groq",
+    "lxml",
     "python-dotenv",
-    "langchain_core"
+    "python-multipart",
+    "selenium",
+    "streamlit",
+    "undetected-chromedriver",
+    "uvicorn",
+    "structlog",
+    "langgraph",
+    "ragas",
+    "langchain-mcp-adapters",
+    "mcp",
+    "ddgs",
+    "langchain-openai"
 ]
 
 for pkg in packages:
